@@ -11,6 +11,10 @@ and its neighbour, calls `space.move`, and closes itself.
 |---|---|
 | `alt-shift-pageup` | Move the focused space one place earlier |
 | `alt-shift-pagedown` | Move the focused space one place later |
+| `alt-shift-left` | Swap the focused pane with the pane to its left |
+| `alt-shift-down` | Swap the focused pane with the pane below |
+| `alt-shift-up` | Swap the focused pane with the pane above |
+| `alt-shift-right` | Swap the focused pane with the pane to its right |
 
 Moving stops at the edge of the space's machine block, the same rule `space.move` uses: spaces
 on another machine are not crossed. Two mods, one per direction, because a key cannot pass an

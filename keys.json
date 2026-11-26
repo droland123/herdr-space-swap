@@ -1,5 +1,9 @@
 {
   "global": {
+    "alt-shift-left": "pane.swap:left",
+    "alt-shift-down": "pane.swap:down",
+    "alt-shift-up": "pane.swap:up",
+    "alt-shift-right": "pane.swap:right",
     "alt-shift-pageup": "mod.open:space-swap-prev",
     "alt-shift-pagedown": "mod.open:space-swap-next"
   }
