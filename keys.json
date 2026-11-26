@@ -1,0 +1,6 @@
+{
+  "global": {
+    "alt-shift-pageup": "mod.open:space-swap-prev",
+    "alt-shift-pagedown": "mod.open:space-swap-next"
+  }
+}
